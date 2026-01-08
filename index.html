@@ -1,45 +1,103 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Your Name — Portfolio</title>
-  <style>
-    body{font-family:system-ui,Arial;max-width:900px;margin:40px auto;padding:0 16px;line-height:1.6}
-    header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-    .pill{padding:6px 10px;border:1px solid #ddd;border-radius:999px}
-    .card{border:1px solid #eee;border-radius:14px;padding:16px;margin:14px 0}
-    a{color:inherit}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Corner of the Internet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5ebe0;
+            color: #5a4a42;
+            line-height: 1.8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 300;
+            margin-bottom: 80px;
+            letter-spacing: 0.5px;
+            color: #6b5b52;
+        }
+
+        .list {
+            margin-bottom: 80px;
+        }
+
+        .list-item {
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+            font-weight: 300;
+        }
+
+        .message {
+            font-size: 1.15rem;
+            margin-bottom: 60px;
+            font-weight: 300;
+            line-height: 2;
+        }
+
+        .closing {
+            font-size: 1.2rem;
+            font-weight: 400;
+            font-style: italic;
+            color: #7a6a5f;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.5rem;
+                margin-bottom: 60px;
+            }
+
+            .list-item {
+                font-size: 1rem;
+            }
+
+            .message {
+                font-size: 1rem;
+            }
+
+            .closing {
+                font-size: 1.05rem;
+            }
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <div class="pill">Data Engineer • ML • Projects</div>
-  </header>
+    <div class="container">
+        <h1>welcome to your quiet-corner of the internet</h1>
+        
+        <div class="list">
+            <div class="list-item">No deadlines</div>
+            <div class="list-item">No pressure</div>
+            <div class="list-item">No expectations</div>
+        </div>
 
-  <p>Short intro about you. What you do, what you’re building, and what roles you want.</p>
+        <div class="message">
+            Just room to grow, explore, and change your mind - <br>
+            as many times as you need
+        </div>
 
-  <section class="card">
-    <h2>Projects</h2>
-    <ul>
-      <li><b>Project 1:</b> One-line impact. <a href="#">GitHub</a></li>
-      <li><b>Project 2:</b> One-line impact. <a href="#">Demo</a></li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>Skills</h2>
-    <p>Python, Spark, SQL, Azure/OCI, Kubernetes, ML…</p>
-  </section>
-
-  <section class="card">
-    <h2>Contact</h2>
-    <p>
-      Email: you@example.com <br/>
-      LinkedIn: <a href="#">link</a> <br/>
-      GitHub: <a href="#">link</a>
-    </p>
-  </section>
+        <div class="closing">
+            Your journey is valid, wherever it leads
+        </div>
+    </div>
 </body>
 </html>
